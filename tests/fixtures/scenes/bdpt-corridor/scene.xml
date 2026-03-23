@@ -1,0 +1,6 @@
+<camera type="perspective" width="128" height="128" fovx="45.0">
+  <eye x="3.300000" y="1.050000" z="0.700000"/>
+  <lookat x="1.800000" y="0.900000" z="0.250000"/>
+  <up x="0.000000" y="1.000000" z="0.000000"/>
+</camera>
+<light mtlname="Light1" radiance="28, 24, 20"/>
